@@ -34,13 +34,13 @@ app = Flask(__name__)
 #     Ces valeurs ne devraient JAMAIS apparaître dans le code
 #     Elles devraient être dans des variables d'environnement
 # ============================================================
-app.secret_key    = "***REMOVED***"
-SECRET_JWT        = "***REMOVED***"
-AWS_ACCESS_KEY    = "***REMOVED***"
-AWS_SECRET        = "***REMOVED***"
-DB_PASSWORD       = "***REMOVED***"
-SMTP_PASSWORD     = "***REMOVED***"
-STRIPE_API_KEY    = "***REMOVED***"
+app.secret_key    = os.environ.get('SECRET_KEY')
+SECRET_JWT        = os.environ.get('SECRET_JWT')
+AWS_ACCESS_KEY    = os.environ.get('AWS_ACCESS_KEY')
+AWS_SECRET        = os.environ.get('AWS_SECRET')
+DB_PASSWORD       = os.environ.get('DB_PASSWORD')
+SMTP_PASSWORD     = os.environ.get('SMTP_PASSWORD')
+STRIPE_API_KEY    = os.environ.get('STRIPE_API_KEY')
 
 
 # ============================================================
